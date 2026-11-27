@@ -1,0 +1,4 @@
+Example 2.10: f is a normalized cocycle and M_f is in BH(8,4); a1 = (0, 0, 0, 0, 2, 2, 2, 2), a2 = (0, 1, 2, 3, 0, 1, 2, 3), f_g = g1 a1 + g2 a2; C is additive; Phi(C) has length 16, 32 words, minimum distance 8, t = 3
+Example 3.12: f(g,(1,0)) = 2 g1 and f(g,(0,1)) = g2; J = [1, 2, 3, 4, 9] is an information set of Phi(C)
+Example 4.3: Algorithm 4.1 returns, for every message m, the codeword with x|_J = m; for m = (1,0,1,1,0): lambda = 3, u2 = 2, c2 = 3, c1 = 1, c = (3, 2, 1, 0, 1, 0, 3, 2), Phi(c) = (1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1)
+all checks passed

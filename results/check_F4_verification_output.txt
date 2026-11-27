@@ -1,0 +1,2 @@
+code 0: cocycle True, BH(32,4) True, |R| = 1 | L-normal information sets among the 6471002 candidates: 0 | J = [0, 2, 5, 7, 41, 43, 44] is an information set: True
+code 1: cocycle True, BH(32,4) True, |R| = 1 | L-normal information sets among the 6471002 candidates: 0 | J = [0, 3, 4, 6, 33, 34, 37] is an information set: True

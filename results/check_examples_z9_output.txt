@@ -1,0 +1,9 @@
+Example 2.9: f is a normalized cocycle and M_f is in BH(3,9); rows [(0, 0, 0), (0, 3, 6), (0, 6, 3)]; C is additive; Phi(C) has length 9, 27 words, minimum distance 6, t = 2
+Example 3.11: the sets ({1} x L) u {(z,y)}, z != 1, are information sets: [[1, 2, 4], [1, 2, 5], [1, 2, 6], [1, 2, 7], [1, 2, 8], [1, 2, 9]]
+Example 4.2: Algorithm 4.1 returns, for every message m, the codeword with x|_J = m; for m = (2,0,0): lambda = 7, i = 2, x = Phi(7, 4, 1) = (2, 0, 1, 1, 2, 0, 0, 1, 2)
+Example 5.12: every psi_x, x in C_E (9 words), fixes Phi(C); P_x only depends on g; P_{f_w} = (1,4,7)(2,5,8)(3,6,9)
+   P(J) for the three trials: [[1, 2, 6], [4, 5, 9], [3, 7, 8]], tau = 3; for J' = {1,2,4}: [[1, 2, 4], [4, 5, 7], [1, 7, 8]], tau = 2
+   the three trials psi_(f_g) correct every error of weight at most 2: 4401 received words checked
+   r = (0, 0, 1, 1, 2, 2, 0, 1, 2): the identity trial encodes r|_J = (0, 0, 2) as Phi(f_(w^2)) = (0, 0, 0, 2, 2, 2, 1, 1, 1), at distance 4
+   the trial f_w: Phi(f_w) = (0, 0, 0, 1, 1, 1, 2, 2, 2), r o P = (1, 2, 2, 0, 1, 2, 0, 0, 1), r' = (1, 2, 2, 1, 2, 0, 2, 2, 0), r'|_J = (1, 2, 0), encoded as Phi(4*1) = (1, 2, 0, 1, 2, 0, 1, 2, 0), at distance 2; it returns (2, 0, 1, 1, 2, 0, 0, 1, 2) = x
+all checks passed

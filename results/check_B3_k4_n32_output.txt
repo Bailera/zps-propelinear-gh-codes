@@ -1,0 +1,9 @@
+k=4 n=32 Z2^5        found   0 orthogonal cocycles (27 rounds, 150 s): non-additive   0 | with an L-normal information set   0 | systematic   0 | |R| of the non-additive {} (150 s)
+   Z4xZ4xZ2, code 0: no L-normal information set; information set containing (1,0): none, so not systematic
+k=4 n=32 Z4xZ4xZ2    found   9 orthogonal cocycles (37 rounds, 150 s): non-additive   9 | with an L-normal information set   8 | systematic   8 | |R| of the non-additive {1: 7, 2: 2} (151 s)
+k=4 n=32 Z2^2xD8     found   1 orthogonal cocycles (33 rounds, 152 s): non-additive   1 | with an L-normal information set   1 | systematic   1 | |R| of the non-additive {1: 1} (152 s)
+k=4 n=32 Z4xQ8       found  10 orthogonal cocycles (36 rounds, 153 s): non-additive  10 | with an L-normal information set  10 | systematic  10 | |R| of the non-additive {1: 9, 2: 1} (153 s)
+k=4 n=32 D32         found   7 orthogonal cocycles (48 rounds, 150 s): non-additive   7 | with an L-normal information set   7 | systematic   7 | |R| of the non-additive {1: 6, 2: 1} (150 s)
+k=4 n=32 Q32         found   3 orthogonal cocycles (31 rounds, 153 s): non-additive   3 | with an L-normal information set   3 | systematic   3 | |R| of the non-additive {1: 2, 2: 1} (153 s)
+k=4 n=32 D8oQ8       found   0 orthogonal cocycles (29 rounds, 155 s): non-additive   0 | with an L-normal information set   0 | systematic   0 | |R| of the non-additive {} (155 s)
+TOTAL: 30 codes, 30 non-additive, 29 with an L-normal information set, 29 systematic

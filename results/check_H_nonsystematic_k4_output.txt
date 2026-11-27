@@ -1,0 +1,4 @@
+1. normalized cocycle: True | BH(32,4): True | |R| = 1
+2. Gray image: 128 distinct words of length 64 | distances [32, 64]
+3. every psi_x fixes Phi(C); the P_x map (1,0) to 64 of the 64 coordinates
+4. information sets among the 67945521 sets of 7 coordinates containing (1,0): 0 (398 s)

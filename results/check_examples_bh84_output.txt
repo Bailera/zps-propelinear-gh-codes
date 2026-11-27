@@ -1,0 +1,23 @@
+Example 2.11: f is a normalized cocycle and M_f is in BH(8,4); C has 32 words; 2 f_xi = (0, 2, 2, 0, 0, 2, 2, 0) is not a codeword; Phi(C) has length 16, minimum distance 8, t = 3; a = f_xi = (0, 1, 3, 0, 2, 3, 1, 2) has order 8, a^(*u) = f_(xi^u) + delta_u 1, and (u, mu) -> a^(*u) + mu 1 is an isomorphism Z_8 x Z_4 -> (C, *)
+Table 1: u, a^(*u), delta_u, f_(xi^u)(xi), f_(xi^u)(xi^4)
+   (0, (0, 0, 0, 0, 0, 0, 0, 0), 0, 0, 0)
+   (1, (0, 1, 3, 0, 2, 3, 1, 2), 0, 1, 2)
+   (2, (1, 0, 3, 2, 1, 0, 3, 2), 1, 3, 0)
+   (3, (0, 0, 1, 1, 2, 2, 3, 3), 0, 0, 2)
+   (4, (0, 2, 0, 2, 0, 2, 0, 2), 0, 2, 0)
+   (5, (2, 1, 1, 0, 0, 3, 3, 2), 2, 3, 2)
+   (6, (1, 2, 3, 0, 1, 2, 3, 0), 1, 1, 0)
+   (7, (2, 0, 3, 1, 0, 2, 1, 3), 2, 2, 2)
+Section 3.1: R = ['xi^0', 'xi^2', 'xi^4', 'xi^6'], |ker(C)| = 16
+Proposition 3.13: J = [1, 2, 3, 4, 9] is an information set; information sets: 136 of the 364 L-normal candidates, 1536 of the 4368 sets of 5 coordinates
+Example 4.4: Algorithm 4.1 returns, for every message m, the codeword with x|_J = m; for m = (1,0,1,1,0): lambda = 3, c(xi) = 2, u in [2, 5], u = 5, mu = 1, x = Phi(3, 2, 2, 1, 1, 0, 0, 3) = (1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0)
+Example 5.13: every psi_x fixes Phi(C) and psi_x(Phi(v)) = Phi(x * v); Pi_E has order 16 and acts regularly; P_a = (1,3,6,7,9,11,14,15)(2,4,5,8,10,12,13,16), P_1 = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12)(13,14)(15,16), and P_x = P_1^mu o P_a^u for x = a^(*u) + mu 1
+   pi~_g is in PAut(Phi(C)) exactly for g in R; pi~_(xi^2) = (1,5,9,13)(2,6,10,14)(3,7,11,15)(4,8,12,16)
+   r = (0, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0): Step 1: r|_J = (0, 0, 0, 1, 0), lambda = 0, c(xi) = 1, u in [1, 6], u = 6, enc_J(r|_J) = Phi(0, 1, 2, 3, 0, 1, 2, 3) = (0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0), at distance 6
+   Step 2: r' = eta(r) = (0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0), errors at 5 and 7; r'|_J = (0, 0, 1, 0, 1), lambda = 0, c(xi) = 3, u in [2, 5], u = 5, enc_J(r'|_J) = Phi(0, 3, 3, 2, 2, 1, 1, 0) = (0, 0, 1, 0, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0), at distance 2
+   Step 3: eta has order 4, eta^(-1) = pi~_(xi^2), and eta^(-1)(enc_J(r'|_J)) = (1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0) = x; message (1, 0, 1, 1, 0)
+   among the pi~_g, g in R, only g in ['xi^2', 'xi^6'] succeed for r; with these four permutations, the best L-normal information set guarantees the correction of 1 error(s)
+   in the order (0,1), (0,xi), (0,xi^2), ... of the labels (lambda, g), the first trial that succeeds for r has label (0, xi^2); P_(f_(xi^2)) = (1,5,9,13)(2,6,10,14)(3,8,11,16)(4,7,12,15)
+   the 16 trials give the 16 permutations of Pi_E, and tau = 4 for them and J
+   Algorithm 5.8 with the 16 trials corrects every error of weight at most 3: 22304 received words checked
+all checks passed
