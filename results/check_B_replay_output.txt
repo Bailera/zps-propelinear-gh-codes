@@ -1,0 +1,60 @@
+Replay of check_B_search.py for the row k = 5, n = 25, G = Z5^2, keeping the data of every code.
+
+k= 2 n= 32 Z2^5       SAME as in check_B_search_output.txt (13 s)
+k= 2 n= 32 Z4xZ2^3    SAME as in check_B_search_output.txt (14 s)
+k= 2 n= 32 Z4xZ4xZ2   SAME as in check_B_search_output.txt (31 s)
+k= 2 n= 32 Z8xZ4      SAME as in check_B_search_output.txt (74 s)
+k= 2 n= 32 Z2^2xD8    SAME as in check_B_search_output.txt (19 s)
+k= 2 n= 32 Z2^2xQ8    SAME as in check_B_search_output.txt (20 s)
+k= 2 n= 32 Z4xD8      SAME as in check_B_search_output.txt (26 s)
+k= 2 n= 32 Z4xQ8      SAME as in check_B_search_output.txt (25 s)
+k= 2 n= 32 Z2xD16     SAME as in check_B_search_output.txt (25 s)
+k= 2 n= 32 Z2xQ16     SAME as in check_B_search_output.txt (48 s)
+k= 2 n= 32 Z2xSD16    SAME as in check_B_search_output.txt (31 s)
+k= 2 n= 32 D32        SAME as in check_B_search_output.txt (49 s)
+k= 2 n= 32 Q32        SAME as in check_B_search_output.txt (76 s)
+k= 2 n= 32 SD32       SAME as in check_B_search_output.txt (78 s)
+k= 2 n= 32 Z8:Z4      SAME as in check_B_search_output.txt (54 s)
+k= 2 n= 32 D8oD8      SAME as in check_B_search_output.txt (21 s)
+k= 2 n= 32 D8oQ8      SAME as in check_B_search_output.txt (22 s)
+k= 2 n= 32 Z2xZ4oD8   SAME as in check_B_search_output.txt (21 s)
+k= 3 n= 27 Z27        SAME as in check_B_search_output.txt (93 s)
+k= 3 n= 27 Z9xZ3      SAME as in check_B_search_output.txt (83 s)
+k= 3 n= 27 Z3^3       SAME as in check_B_search_output.txt (20 s)
+k= 3 n= 27 3^(1+2)+   SAME as in check_B_search_output.txt (41 s)
+k= 3 n= 27 3^(1+2)-   SAME as in check_B_search_output.txt (87 s)
+k= 5 n= 25 Z25        SAME as in check_B_search_output.txt (56 s)
+k= 5 n= 25 Z5^2       SAME as in check_B_search_output.txt (82 s)
+
+G = Z5^2, code by code (index, |R|, L-normal information set):
+   0  |R| = 5  yes
+   1  |R| = 5  yes
+   2  |R| = 5  yes
+   3  |R| = 5  yes
+   4  |R| = 5  yes
+   5  |R| = 5  yes
+   6  |R| = 5  yes
+   7  |R| = 5  yes
+   8  |R| = 5  yes
+   9  |R| = 5  yes
+  10  |R| = 5  yes
+  11  |R| = 5  yes
+  12  |R| = 5  yes
+  13  |R| = 5  yes
+  14  |R| = 5  yes
+  15  |R| = 5  yes
+  16  |R| = 5  yes
+  17  |R| = 5  yes
+  18  |R| = 5  yes
+  19  |R| = 5  yes
+  20  |R| = 1  no
+  21  |R| = 5  yes
+  22  |R| = 5  yes
+  23  |R| = 5  yes
+  24  |R| = 5  yes
+  25  |R| = 5  yes
+  26  |R| = 5  yes
+  27  |R| = 5  yes
+  28  |R| = 5  yes
+codes without an L-normal information set: [20], with |R| = [1]
+codes with R trivial: [20]
