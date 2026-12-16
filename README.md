@@ -30,7 +30,7 @@ results/         the outputs used in the article and the data files
 - `experiments/`: each file starts with a description and the command that writes its output.
 - `results/*_output.txt`: the outputs. The `.json`, `.npy` and `.npz` files are data written by some scripts and read
   by others.
-- `results/counterexample_k4_n32.txt`: the cocycle of Example 5.11, in plain text.
+- `results/counterexample_k4_n32.txt`: the cocycle of Example 5.7, in plain text.
 - `results/nonnormal_k4_Z4Z4Z2_777.txt`: the two cocycles of `results/nonnormal_k4_Z4Z4Z2_777.npy`, in plain text.
 - `results/check_B_replay_z5_codes.txt`: the 29 cocycles of Z5 x Z5 with values in Z5 found by `check_B_search.py`,
   in plain text, with |R| and whether the Gray image has an L-normal information set.
@@ -41,15 +41,15 @@ The scripts are in `experiments/`.
 
 | Article | Scripts |
 |---|---|
-| Examples 2.9, 3.11, 4.2 and 5.12: the code over Z9 | `check_examples_z9.py` |
+| Examples 2.9, 3.11, 4.2 and 5.11: the code over Z9 | `check_examples_z9.py` |
 | Examples 2.10, 3.12 and 4.3: the code over Z4 with G = Z2 x Z4 | `check_examples_z2z4.py` |
-| Example 2.11, Table 1, the set R of Section 3.1, Proposition 3.13 and the numbers after it, Examples 4.4 and 5.13: the BH(8,4) code | `check_examples_bh84.py` |
-| Remark after Corollary 3.9: G = Z9 with values in Z3 | `check_A_exhaustive.py` (row k = 3, n = 9, Z9) |
-| Remark after Corollary 3.9: G = Z9 and Z3 x Z3 with values in Z9, and G = Z5 x Z5 with values in Z5 | `check_B_search.py` (rows k = 9, n = 9, and k = 5, n = 25, Z5^2) |
+| Example 2.11 (with the powers of the generator a), Proposition 3.13, Examples 4.4 and 5.13 (the set R and the trials): the BH(8,4) code | `check_examples_bh84.py` |
+| Section 3.3, after Theorem 3.8: G = Z9 with values in Z3 | `check_A_exhaustive.py` (row k = 3, n = 9, Z9) |
+| Section 3.3, after Theorem 3.8: G = Z5 x Z5 with values in Z5 (the search also covers other groups) | `check_B_search.py` (rows k = 9, n = 9, and k = 5, n = 25, Z5^2) |
 | The 29 codes over Z5 x Z5 with values in Z5, one by one: the only one without an L-normal information set is the one with R trivial | `check_B_replay.py` |
-| Example 3.10 | `check_G_nonsystematic.py` |
-| Section 3.4: the two codes over Z4 x Z4 x Z2 whose Gray images are systematic but have no L-normal information set | `check_F3_directed_search.py` (search), `check_F4_verification.py` (check) |
-| Example 5.11 | `check_B3_k4_n32.py` (the search that found the cocycle), `check_H_nonsystematic_k4.py` (no information set), `check_counterexample_formula.py` (the formula for the cocycle) |
+| Example 3.9 | `check_G_nonsystematic.py` |
+| Example 3.10: the two codes over Z4 x Z4 x Z2 whose Gray images are systematic but have no L-normal information set | `check_F3_directed_search.py` (search), `check_F4_verification.py` (check) |
+| Example 5.7 | `check_B3_k4_n32.py` (the search that found the cocycle), `check_H_nonsystematic_k4.py` (no information set), `check_counterexample_formula.py` (the formula for the cocycle) |
 
 ## Running the checks
 
