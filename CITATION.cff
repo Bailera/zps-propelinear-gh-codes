@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite them as below."
+type: software
+title: 'Code and data for "Systematic encoding and permutation decoding for Z_{p^s}-propelinear generalized Hadamard codes"'
+abstract: >-
+  Code, data and outputs of the computations of the article "Systematic encoding and permutation decoding for
+  Z_{p^s}-propelinear generalized Hadamard codes", by J. A. Armario and I. Bailera. The README says which script
+  checks each result of the article.
+authors:
+  - given-names: José Andrés
+    family-names: Armario
+    orcid: "https://orcid.org/0000-0001-5142-8451"
+    affiliation: "IMUS & Departamento de Matemática Aplicada I, Universidad de Sevilla, Spain"
+  - given-names: Ivan
+    family-names: Bailera
+    orcid: "https://orcid.org/0000-0001-6772-4802"
+    affiliation: "Centro Universitario de la Defensa, Zaragoza, Spain; Instituto Universitario de Matemáticas y Aplicaciones (IUMA), Universidad de Zaragoza, Spain"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/Bailera/zps-propelinear-gh-codes"
+keywords:
+  - Butson Hadamard matrix
+  - propelinear code
+  - generalized Hadamard code
+  - systematic encoding
+  - permutation decoding
