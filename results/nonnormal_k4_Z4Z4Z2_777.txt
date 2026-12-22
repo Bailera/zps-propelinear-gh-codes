@@ -1,9 +1,9 @@
-# The two cocycles of results/nonnormal_k4_Z4Z4Z2_777.npy, in plain text: Section 3.4 of the article.
+# The two cocycles of results/nonnormal_k4_Z4Z4Z2_777.npy, in plain text: Example 3.10 of the article.
 # G = Z4 x Z4 x Z2 (n = 32).  The element g = (g1, g2, g3), with 0 <= g1, g2 <= 3 and 0 <= g3 <= 1, has index
 # 8 g1 + 2 g2 + g3; the identity has index 0.  T[g][h] is the index of gh.  f[g][h] in Z4 is a normalized orthogonal
 # cocycle whose code has a systematic Gray image without an L-normal information set (check_F3_directed_search.py
-# found them, check_F4_verification.py checks them).  The first one is the cocycle given by a formula in Section
-# 3.4: f(g,h) = 2 g1 h2 + phi(g) + phi(h) - phi(gh), with the table of phi given there.
+# found them, check_F4_verification.py checks them).  The first one is the cocycle of the formula of Example 3.10:
+# f(g,h) = 2 g1 h2 + phi(g) + phi(h) - phi(gh), with the table of phi given there.
 
 [G table T, 32 rows]
 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31

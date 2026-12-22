@@ -1,4 +1,4 @@
-"""Example 5.11 of the article: the formula for the cocycle f over G = Z4 x Z4 x Z2 (k = 4, n = 32).
+"""Example 5.7 of the article: the formula for the cocycle f over G = Z4 x Z4 x Z2 (k = 4, n = 32).
 
 Write g = (g1, g2, g3) with 0 <= g1, g2 <= 3 and 0 <= g3 <= 1, with index 8 g1 + 2 g2 + g3.  The article gives
   f(g,h) = -[g2+h2 >= 4] - g3 h3 - g1 h2 + 2 g1 h3 + 2 g2 h3 + phi(g) + phi(h) - phi(gh)   in Z_4,
@@ -17,7 +17,7 @@ from bhfp.gray_lib import cyclic, direct, groups_of_order_16, kernel_subgroup, o
 
 from bhfp.groups import is_butson_log, is_cocycle
 
-# phi(g1, g2, g3): rows g1 = 0..3, columns (g2, g3) in lexicographic order, as in Example 5.11
+# phi(g1, g2, g3): rows g1 = 0..3, columns (g2, g3) in lexicographic order, as in Example 5.7
 PHI = [[0, 0, 0, 1, 3, 1, 3, 1],
        [0, 0, 0, 3, 1, 0, 1, 1],
        [1, 2, 2, 3, 1, 0, 1, 3],

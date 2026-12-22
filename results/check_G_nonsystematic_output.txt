@@ -8,5 +8,7 @@ p = 19: phi bent: True (0.0 s)
 p = 23: phi bent: True (0.0 s)
 p = 29: phi bent: True (0.0 s)
 p = 31: phi bent: True (0.0 s)
-f = delta(phi), p = 5: cocycle True, BH(25,5) True | information sets among the 2300 sets of 3 coordinates: 0 | |R| = 1
-f = delta(phi), p = 7: cocycle True, BH(49,7) True | information sets among the 18424 sets of 3 coordinates: 0 | |R| = 1
+f = delta(phi), p = 5: cocycle True, BH(25,5) True | information sets among the 276 sets of 3 coordinates that contain (0,0): 0, among all the 2300 sets of 3 coordinates: 0 | |R| = 1
+f = delta(phi), p = 7: cocycle True, BH(49,7) True | information sets among the 1128 sets of 3 coordinates that contain (0,0): 0, among all the 18424 sets of 3 coordinates: 0 | |R| = 1
+f = delta(phi), p = 3: f bilinear True, |R| = 9 = n, so C is additive
+all checks passed

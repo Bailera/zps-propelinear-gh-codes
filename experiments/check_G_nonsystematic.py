@@ -1,9 +1,12 @@
-"""Example 3.10 of the article.  For an odd prime p let phi(x, y) = x^(p-1) + x y^(p-2) on F_p^2 and
+"""Example 3.9 of the article.  For an odd prime p let phi(x, y) = x^(p-1) + x y^(p-2) on F_p^2 and
 f = delta(phi), f(g, h) = phi(g) + phi(h) - phi(g + h), a normalized cocycle of G = Z_p^2 with values in Z_p.
   1. phi is bent: every derivative D_u phi(X) = phi(X + u) - phi(X), u != 0, is balanced.  So f is orthogonal.
-     The article proves this for every odd p; here it is checked for p <= 31.
+     The article uses this for p = 5 and p = 7, by a theorem of Kantor; here it is checked for the odd p <= 31.
   2. For p = 5 and p = 7, on the code C_f = Phi(C_f) (s = 1): f is a normalized cocycle, M_f is a BH(p^2, p) matrix,
-     no set of 3 coordinates is an information set (all C(25,3) and C(49,3) sets), and the subgroup R is trivial.
+     and none of the C(p^2 - 1, 2) sets of 3 coordinates that contain (0, 0), 276 and 1128, is an information set.
+     The other sets of 3 coordinates are not information sets either (all C(25,3) and C(49,3) sets), and the subgroup
+     R is trivial.
+  3. For p = 3, f is bilinear and the code is additive (after Example 3.9).
 
 Usage:  python experiments/check_G_nonsystematic.py > results/check_G_nonsystematic_output.txt
 """
@@ -42,11 +45,26 @@ def code_check(p):
     W = np.array([(lam + f[g]) % p for lam in range(p) for g in range(n)])
     ok_coc = is_cocycle(f, T, p)
     ok_bh = is_butson_log(f, p) and bool(orthogonal_mask(f[None], p, p)[0])
-    info = int(systematic_mask(W, p, all_combos(n, 3)).sum())
+    sets = all_combos(n, 3)
+    with0 = sets[sets[:, 0] == 0]                                # the sets that contain the coordinate (0, 0)
+    info, info0 = int(systematic_mask(W, p, sets).sum()), int(systematic_mask(W, p, with0).sum())
     R = kernel_subgroup(f, p)
-    print(f"f = delta(phi), p = {p}: cocycle {ok_coc}, BH({n},{p}) {ok_bh} | information sets among the"
-          f" {len(all_combos(n, 3))} sets of 3 coordinates: {info} | |R| = {len(R)}", flush=True)
-    assert ok_coc and ok_bh and info == 0 and len(R) == 1
+    print(f"f = delta(phi), p = {p}: cocycle {ok_coc}, BH({n},{p}) {ok_bh} | information sets among the {len(with0)}"
+          f" sets of 3 coordinates that contain (0,0): {info0}, among all the {len(sets)} sets of 3 coordinates: {info}"
+          f" | |R| = {len(R)}", flush=True)
+    assert ok_coc and ok_bh and info0 == info == 0 and len(R) == 1 and len(with0) == (n - 1) * (n - 2) // 2
+
+
+def additive_case():
+    p, n = 3, 9
+    phi = phi_table(p)
+    els = [(x, y) for x in range(p) for y in range(p)]
+    T = direct(cyclic(p), cyclic(p))
+    f = np.array([[(phi[g] + phi[h] - phi[((g[0] + h[0]) % p, (g[1] + h[1]) % p)]) % p for h in els] for g in els])
+    bilinear = all(((f[g] + f[h] - f[T[g][h]]) % p == 0).all() and ((f[:, g] + f[:, h] - f[:, T[g][h]]) % p == 0).all()
+                   for g in range(n) for h in range(n))
+    print(f"f = delta(phi), p = 3: f bilinear {bilinear}, |R| = {len(kernel_subgroup(f, p))} = n, so C is additive")
+    assert bilinear and is_cocycle(f, T, p) and len(kernel_subgroup(f, p)) == n
 
 
 if __name__ == "__main__":
@@ -54,3 +72,5 @@ if __name__ == "__main__":
         assert bent(p)
     for p in (5, 7):
         code_check(p)
+    additive_case()
+    print("all checks passed")

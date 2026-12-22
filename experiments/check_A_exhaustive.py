@@ -5,8 +5,9 @@
   - normal systematic sets: K = m + s coordinates of Phi(C) containing (1, y) for y in L = {0, e_0, ..., e_{s-2}}
     and bijective onto Z_p^K; we count them among all C(N - s, m) normal candidates;
   - for k = 4 and n = 8, also every systematic 5-set (normal or not).
-The article uses the row k = 3, n = 9, Z9, in the remark after Corollary 3.9: the 18 orthogonal cocycles are all
-non-additive, and all their codes have a normal information set, which for s = 1 is L-normal.
+The full cocycle identity (all the triples) is checked for every orthogonal cocycle.
+The article uses the row k = 3, n = 9, Z9, in Section 3.3, after Theorem 3.8: the 18 orthogonal cocycles give
+non-additive codes with |R| = 3, and all of them have a normal information set, which for s = 1 is L-normal.
 
 Usage:  python experiments/check_A_exhaustive.py > results/check_A_exhaustive_output.txt
 """
@@ -17,7 +18,7 @@ from collections import Counter
 import numpy as np
 
 from _setup import RESULTS
-from bhfp.gray_lib import (GROUPS, all_combos, cyclic, gray_words, groups_of_order_16, normal_combos,
+from bhfp.gray_lib import (GROUPS, all_combos, check_cocycles, cyclic, gray_words, groups_of_order_16, normal_combos,
                            orthogonal_cocycles_mod, systematic_mask)
 
 CASES = [  # (k, p, s, groups)
@@ -75,6 +76,7 @@ for k, p, s, names in CASES:
         m = round(np.log(n) / np.log(p))
         t0 = time.time()
         total, F = orthogonal_cocycles_mod(T, p, s)
+        assert all(check_cocycles(F[i:i + 2000], T, k).all() for i in range(0, len(F), 2000))
         cn = normal_combos(n, p, s)
         ca = all_combos(n * p ** (s - 1), m + s) if (k == 4 and n == 8) else None
         st = [analyse(f, T, k, p, s, cn, ca) for f in F]

@@ -1,8 +1,8 @@
-# The cocycle f of Example 5.11 of the article.
+# The cocycle f of Example 5.7 of the article.
 # G = Z4 x Z4 x Z2 (n = 32).  The element g = (g1, g2, g3), with 0 <= g1, g2 <= 3 and 0 <= g3 <= 1, has index
 # 8 g1 + 2 g2 + g3; the identity has index 0.  T[g][h] is the index of gh.  f[g][h] in Z4 is the normalized orthogonal
 # cocycle: the first code over Z4 x Z4 x Z2 found by check_B3_k4_n32.py (results/check_B3_k4_n32.npz).  M_f is a
-# BH(32,4) matrix, and the Gray image of C_f is not systematic (check_H_nonsystematic_k4.py).  As in Example 5.11,
+# BH(32,4) matrix, and the Gray image of C_f is not systematic (check_H_nonsystematic_k4.py).  As in Example 5.7,
 # f(g,h) = -[g2+h2 >= 4] - g3 h3 - g1 h2 + 2 g1 h3 + 2 g2 h3 + phi(g) + phi(h) - phi(gh), with the table of phi given
 # there (check_counterexample_formula.py).
 

@@ -2,9 +2,9 @@
 40 codes per group).  Every code found is saved in results/check_B3_k4_n32.npz (one array per group).  For each code
 the backtracking search of gray_lib decides whether the Gray image has an L-normal information set.  When it has
 none, an exhaustive search for an information set containing the coordinate (1,0) decides whether it is systematic:
-by Theorem 5.5, Corollary 5.6(d) and Lemma 3.4(a) of the article this suffices, because the permutations P_x act
+by Theorem 5.5, Corollary 5.6(c) and Lemma 3.4(a) of the article this suffices, because the permutations P_x act
 transitively on the 64 coordinates and map information sets to information sets.  The first code over Z4 x Z4 x Z2
-has no information set: it is the cocycle of Example 5.11 (see check_H_nonsystematic_k4.py).
+has no information set: it is the cocycle of Example 5.7 (see check_H_nonsystematic_k4.py).
 
 Usage:  python experiments/check_B3_k4_n32.py > results/check_B3_k4_n32_output.txt
 """

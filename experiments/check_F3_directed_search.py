@@ -1,8 +1,8 @@
 """Local search for orthogonal cocycles of G = Z4 x Z4 x Z2 with values in Z_4 (n = 32), with the seed and the time
 limit in seconds given on the command line; for the article, seed 777 and 2400 s.  The codes whose Gray image has no
 L-normal information set are saved in results/nonnormal_k4_Z4Z4Z2_<seed>.npy.  For them, an exhaustive search for an
-information set containing the coordinate (1,0) decides whether Phi(C) is systematic (by Theorem 5.5, Corollary 5.6(d)
-and Lemma 3.4(a) of the article).  The search found the two codes of Section 3.4 of the article, whose Gray images are
+information set containing the coordinate (1,0) decides whether Phi(C) is systematic (by Theorem 5.5, Corollary 5.6(c)
+and Lemma 3.4(a) of the article).  The search found the two codes of Example 3.10 of the article, whose Gray images are
 systematic but have no L-normal information set (see check_F4_verification.py).
 
 Usage:  python experiments/check_F3_directed_search.py 777 2400 > results/check_F3_directed_search_output.txt

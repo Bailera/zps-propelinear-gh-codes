@@ -1,17 +1,16 @@
-"""The code over Z_9 of Examples 2.9, 3.11, 4.2 and 5.12 of the article.
+"""The code over Z_9 of Examples 2.10, 3.11, 4.2 and 5.11 of the article.
 
 p = 3, s = 2, k = 9, G = <w> of order 3 (w^i <-> i), f(w^i, w^j) = 3ij in Z_9.  Gray map phi(b)_y = b_1 + b_0 y,
 y in Y = Z_3.  The coordinate (w^i, y) of Phi(C) has position 3i + y + 1.
 
-  - Example 2.9: f is a normalized orthogonal cocycle, C is additive, Phi(C) has 27 words and minimum distance 6.
+  - Example 2.10: f is a normalized orthogonal cocycle, C is additive, Phi(C) has 27 words and minimum distance 6.
   - Example 3.11: the six sets ({1} x L) u {(z, y)}, z != 1, are information sets; J = {1, 2, 6}.
   - Example 4.2: the steps of Algorithm 4.1 for J, on every message, and the message (2, 0, 0).
-  - Example 5.12: the trials psi_x, x in C_E, their permutations, tau = 3 for J and 2 for J' = {1, 2, 4}, every error
+  - Example 5.11: the trials psi_x, x in C_E, their permutations, tau = 3 for J and 2 for J' = {1, 2, 4}, every error
     of weight at most 2 is corrected, and the word r of the text.
 
 Usage:  python experiments/check_examples_z9.py > results/check_examples_z9_output.txt
 """
-import cmath
 import itertools
 
 p, s, k, n = 3, 2, 9, 3
@@ -39,12 +38,17 @@ def proj(w, J):
     return tuple(w[q - 1] for q in J)
 
 
-# ---- Example 2.9
+def balanced(row):
+    """Lemma 2.9: the powers of zeta_k with the exponents of the row sum to zero iff N_c = N_(c + k/p) for every c,
+    where N_c is the number of entries equal to c."""
+    return all(row.count(c) == row.count((c + k // p) % k) for c in range(k))
+
+
+# ---- Example 2.10
 assert all((f(a, b) + f((a + b) % 3, c) - f(b, c) - f(a, (b + c) % 3)) % k == 0
            for a in range(3) for b in range(3) for c in range(3))
 assert all(f(0, j) == f(j, 0) == 0 for j in range(3))
-assert all(abs(sum(cmath.exp(2j * cmath.pi * (f(a, z) - f(b, z)) / k) for z in range(n))) < 1e-9
-           for a in range(3) for b in range(3) if a != b)
+assert all(balanced(word(g, 0)) for g in range(1, 3))                                    # orthogonal
 rows = [word(g, 0) for g in range(3)]
 assert rows == [(0, 0, 0), (0, 3, 6), (0, 6, 3)]
 C = {word(g, lam): (g, lam) for g in range(3) for lam in range(k)}
@@ -54,7 +58,7 @@ assert all(gray(b0 + 3 * b1) == (b1, (b1 + b0) % 3, (b1 + 2 * b0) % 3) for b0 in
 img = {Phi(w): w for w in C}
 d = min(dist(u, v) for u, v in itertools.combinations(img, 2))
 t = (d - 1) // 2
-print(f"Example 2.9: f is a normalized cocycle and M_f is in BH(3,9); rows {rows}; C is additive;"
+print(f"Example 2.10: f is a normalized cocycle and M_f is in BH(3,9); rows {rows}; C is additive;"
       f" Phi(C) has length 9, {len(img)} words, minimum distance {d}, t = {t}")
 assert (len(img), d, t) == (27, 6, 2)
 
@@ -85,7 +89,7 @@ print(f"Example 4.2: Algorithm 4.1 returns, for every message m, the codeword wi
       f" for m = (2,0,0): lambda = {lam}, i = {i}, x = Phi{word(i, lam)} = {x42}")
 assert (lam, i, word(i, lam), x42) == (7, 2, (7, 4, 1), (2, 0, 1, 1, 2, 0, 0, 1, 2))
 
-# ---- Example 5.12
+# ---- Example 5.11
 E = {0, 3, 6}
 CE = [w for w in C if all(v in E for v in w)]
 assert len(CE) == 9
@@ -116,7 +120,7 @@ for x in CE:                                          # Theorem 5.5: psi_x(Phi(v
         assert psi(x, Phi(v)) == Phi(xv)
     assert {psi(x, w) for w in img} == set(img)
 Pw = P_of(word(1, 0))
-print("Example 5.12: every psi_x, x in C_E (9 words), fixes Phi(C); P_x only depends on g;",
+print("Example 5.11: every psi_x, x in C_E (9 words), fixes Phi(C); P_x only depends on g;",
       "P_{f_w} =", "".join(f"({q},{Pw(q)},{Pw(Pw(q))})" for q in (1, 2, 3)))
 assert [Pw(q) for q in range(1, 10)] == [4, 5, 6, 7, 8, 9, 1, 2, 3]
 

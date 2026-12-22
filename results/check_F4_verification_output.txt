@@ -1,2 +1,4 @@
-code 0: cocycle True, BH(32,4) True, |R| = 1 | L-normal information sets among the 6471002 candidates: 0 | J = [0, 2, 5, 7, 41, 43, 44] is an information set: True
-code 1: cocycle True, BH(32,4) True, |R| = 1 | L-normal information sets among the 6471002 candidates: 0 | J = [0, 3, 4, 6, 33, 34, 37] is an information set: True
+1. the formula of the article gives code 0, and the files .npy and .txt have the same codes: True
+2. code 0: normalized cocycle True, orthogonal True, |R| = 1 | the positions [1, 3, 6, 8, 42, 44, 45] form an information set: True | information sets among the 6471002 sets of 7 positions that contain 1 and 2: 0
+2. code 1: normalized cocycle True, orthogonal True, |R| = 1 | the positions [1, 4, 5, 7, 34, 35, 38] form an information set: True | information sets among the 6471002 sets of 7 positions that contain 1 and 2: 0
+all checks passed

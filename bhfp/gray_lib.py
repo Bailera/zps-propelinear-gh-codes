@@ -100,13 +100,6 @@ def generators(T):
     return S
 
 
-def is_group(T):
-    n = len(T)
-    if sorted(T[0]) != list(range(n)) or any(sorted(r) != list(range(n)) for r in T):
-        return False
-    return all(T[T[a][b]][c] == T[a][T[b][c]] for a in range(n) for b in range(n) for c in range(n))
-
-
 # --------------------------------------------------------------------------------------------- cocycles ----
 
 _CACHE = {}
@@ -290,7 +283,7 @@ def random_cocycles(T, p, s, count, rng, batch=4000):
 
 def orthogonal_mask(F, k, p):
     """F: m x n x n over Z_k, k = p^s.  Row g != 1 satisfies sum_z zeta^{f(g,z)} = 0 iff its value counts N_c
-    satisfy N_c = N_{c + k/p} (Lemma 2.8 of the article)."""
+    satisfy N_c = N_{c + k/p} (Lemma 2.9 of the article)."""
     m, n, _ = F.shape
     ok = np.ones(m, dtype=bool)
     h = k // p
@@ -333,11 +326,6 @@ def kernel_subgroup(f, k, T=None):
     rows = {tuple(f[g] % k): g for g in range(n)}
     R = [g for g in range(n) if all(tuple((f[g] + f[h]) % k) in rows for h in range(n))]
     return R
-
-
-def kernel_size(W, k):
-    S = {tuple(w) for w in W}
-    return sum(all(tuple((w + c) % k) in S for c in W) for w in W)
 
 
 def systematic_mask(B, q, combos, chunk=20000):

@@ -3,8 +3,9 @@ search (gray_lib.search_orthogonal: f = f0 + delta(phi), f0 a uniformly random c
 time while the imbalance does not grow).  The codes found are not a uniform sample.  For each code: additive or not,
 |R|, and whether Phi(C) has an L-normal information set (normal candidates tried in random order; we also estimate
 the proportion of L-normal candidates that are information sets on a random sample of 2000).
-The article uses the rows k = 9, n = 9 (G = Z9 and Z3^2) and k = 5, n = 25 (G = Z5^2), in the remark after
-Corollary 3.9.  The searches stop after a fixed time, so a rerun on another machine may find other numbers of codes.
+The article uses the row k = 5, n = 25, G = Z5^2, in Section 3.3, after Theorem 3.8 (see check_B_z5_codes.py for the
+check of its 29 codes).  The searches stop after a fixed time, so a rerun on another machine may find other numbers
+of codes; check_B_replay.py repeats this one.
 
 Usage:  python experiments/check_B_search.py > results/check_B_search_output.txt
 """

@@ -1,0 +1,3 @@
+1. G = Z4, k = 2: rows ['0000', '0011', '0101', '0110']; {'normalized cocycle': True, 'Hadamard matrix': True, 'rows closed under addition, of exponent 2': True, 'C additive': True}; f(1,2) = 1, f(1,1) + f(1,1) = 0
+2. G = Z9, k = 3: 18 of the 6561 normalized cocycles are orthogonal; |R| = [3]; L-normal information sets among the 28 candidates: at least 18; delta(phi) with phi(3i + j) = ij is one of them: True
+all checks passed

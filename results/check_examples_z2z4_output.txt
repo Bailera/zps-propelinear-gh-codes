@@ -1,4 +1,6 @@
-Example 2.10: f is a normalized cocycle and M_f is in BH(8,4); a1 = (0, 0, 0, 0, 2, 2, 2, 2), a2 = (0, 1, 2, 3, 0, 1, 2, 3), f_g = g1 a1 + g2 a2; C is additive; Phi(C) has length 16, 32 words, minimum distance 8, t = 3
+Example 2.11: f is a normalized cocycle and M_f is in BH(8,4); a1 = (0, 0, 0, 0, 2, 2, 2, 2), a2 = (0, 1, 2, 3, 0, 1, 2, 3), f_g = g1 a1 + g2 a2; C is additive; Phi(C) has length 16, 32 words, minimum distance 8, t = 3
 Example 3.12: f(g,(1,0)) = 2 g1 and f(g,(0,1)) = g2; J = [1, 2, 3, 4, 9] is an information set of Phi(C)
 Example 4.3: Algorithm 4.1 returns, for every message m, the codeword with x|_J = m; for m = (1,0,1,1,0): lambda = 3, u2 = 2, c2 = 3, c1 = 1, c = (3, 2, 1, 0, 1, 0, 3, 2), Phi(c) = (1, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1)
+Example 5.12: R = G; the eight permutations pi~_g are in PAut(Phi(C)); the sets g + J are [[1, 2, 3, 4, 9], [3, 4, 5, 6, 11], [5, 6, 7, 8, 13], [1, 2, 7, 8, 15], [1, 9, 10, 11, 12], [3, 11, 12, 13, 14], [5, 13, 14, 15, 16], [7, 9, 10, 15, 16]]; the least size of a set of positions that meets them all is tau = 4
+   the eight permutations correct every error of weight at most 3: 22304 received words checked
 all checks passed
